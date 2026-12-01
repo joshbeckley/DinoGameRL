@@ -41,11 +41,11 @@ I do think this is an error on my part in either how the model learns from past 
 
 After cactus ~45 the game becomes to fast and the dino almost always lands on the cactus. This is a game design flaw. It shouldn't become impossible but rather reach a limit and then it becomes a game of stamia (which the dino should do well in)
 
-![Episode reward](results/training_metrics_episode_reward.png)
-![Cacti passed](results/training_metrics_cacti_passed.png)
-![Episode length](results/training_metrics_episode_length.png)
-![Jump actions](results/training_metrics_jump_actions.png)
-![Exploration rate](results/training_metrics_exploration_rate.png)
+<img src="results/training_metrics_episode_reward.png" width="716" alt="Episode reward">
+<img src="results/training_metrics_cacti_passed.png" width="716" alt="Cacti passed">
+<img src="results/training_metrics_episode_length.png" width="716" alt="Episode length">
+<img src="results/training_metrics_jump_actions.png" width="716" alt="Jump actions">
+<img src="results/training_metrics_exploration_rate.png" width="716" alt="Exploration rate">
 
 ## Getting started
  
@@ -108,6 +108,10 @@ The state vector is:
 - distance to the next cactus
 - dino height above the ground
 - dino vertical velocity
+
+<img src="assets/DinoNNArchitecture.jpg" width="716" alt="Architecture">
+
+### Reward Function
 
 The reward function I finished on took a lot of trial and error. The agent gets a small reward for surviving each step, a extra reward for passing a cactus, negative reward for jumping at the wrong moment and a HUGE negative reward for hitting into a cactus. The penalty for unecessary jumping was essential, because the dino kept getting lucky and making it far by just spamming the jump - so I had to focus on discouraging unecessary jumps. 
 
