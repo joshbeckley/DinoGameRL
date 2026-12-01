@@ -5,9 +5,9 @@ from torch import nn
 import random
 import sys
 from pathlib import Path
-from game import Game
+from game.game import Game
 from datetime import datetime
-from training_metrics import TrainingMetrics
+from training.training_metrics import TrainingMetrics
 
 
 device = torch.device("cpu")

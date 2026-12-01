@@ -1,5 +1,5 @@
 import pygame
-from constants import (
+from game.constants import (
     FLOOR_Y,
     WINDOW_WIDTH,
     CACTUS_FREQUENCY_SECS,
@@ -10,9 +10,9 @@ from constants import (
     VELOCITY,
 )
 import random
-from cactus import Cactus
-from ground import Ground
-from visualizer import NeuralNetworkVisualizer
+from game.cactus import Cactus
+from game.ground import Ground
+from visualization.visualizer import NeuralNetworkVisualizer
 
 class Environment:
 

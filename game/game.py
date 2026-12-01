@@ -1,7 +1,7 @@
 import pygame
-from constants import WINDOW_HEIGHT, WINDOW_WIDTH, FLOOR_Y, FPS, GAME_SPEED
-from dino import Dino
-from environment import Environment
+from game.constants import WINDOW_HEIGHT, WINDOW_WIDTH, FLOOR_Y, FPS, GAME_SPEED
+from game.dino import Dino
+from game.environment import Environment
 import random
 
 class Game:

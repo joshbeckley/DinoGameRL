@@ -1,6 +1,6 @@
 import pygame
-from constants import GRAVITY, FLOOR_Y, DINO_X, VELOCITY
-from image_utils import load_image
+from game.constants import GRAVITY, FLOOR_Y, DINO_X, VELOCITY
+from game.image_utils import load_image
 
 class Dino(pygame.sprite.Sprite):
     def __init__(self, starting_y, img_path):

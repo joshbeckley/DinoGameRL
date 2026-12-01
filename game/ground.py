@@ -1,5 +1,5 @@
 import pygame
-from image_utils import load_image
+from game.image_utils import load_image
 
 class Ground(pygame.sprite.Sprite):
 
